@@ -1,0 +1,6 @@
+streamlit
+matplotlib
+biopython
+requests
+reportlab
+pandas
